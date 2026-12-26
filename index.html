@@ -10,9 +10,17 @@
   <p>文章</p>
 
 <ol>
-  <li>README付きのリポジトリを作る <button>できた</button> </li>
+  <li>README付きのリポジトリを作る <button id = "btn">できた</button> </li>
   <li>READMEを一行変えてcommitする <button>できた</button> </li>
   <li>index.htmlを作って公開する <button>できた</button> </li>
 </ol>
+
+<script>
+  const btn = document.getElementById("btn");
+  message.addEventListener("click", function () {
+  message.textContent = "✓ できた!";
+  });
+</script>
+
 </body>
 </html>
